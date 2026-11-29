@@ -1,0 +1,11 @@
+{
+  "host": "/Users/chenyucao/.local/share/herdr-chat/current/bin/herdr-chat-host",
+  "node": "/Users/chenyucao/.local/bin/node",
+  "hc": "/Users/chenyucao/.local/bin/hc",
+  "version": "0.6.0",
+  "build": "de9f121ba161",
+  "installedAt": 1795452929566,
+  "channel": "release",
+  "update": "curl -fsSL https://raw.githubusercontent.com/ChmaraX/herdr-chat/main/install.sh | sh -s --",
+  "codex": "/Users/chenyucao/.local/bin/codex"
+}

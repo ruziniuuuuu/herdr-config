@@ -1,0 +1,15 @@
+{
+  "programs": {
+    "herdr-web-browser": {
+      "name": "Browser",
+      "icon": "mods/herdr-web-browser/icon.svg",
+      "tint": true,
+      "tile": "#1a73e8",
+      "color": "#ffffff",
+      "run": [
+        "/Users/chenyucao/.config/herdr/plugins/github-installations/herdr-web-browser-c3ad05caf350/18651-0/checkout/target/release/herdr-web-browser",
+        "menu-open"
+      ]
+    }
+  }
+}

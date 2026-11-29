@@ -1,0 +1,15 @@
+{
+  "place": "none",
+  "title": "Code",
+  "palette": [
+    { "title": "Code: Quick Open File / Space", "command": "vsc.quickopen", "words": "file open search jump" },
+    { "title": "Code: Save Active File", "command": "vsc.save", "words": "write editor file" },
+    { "title": "Code: Show Explorer", "command": "vsc.view-explorer", "words": "files sidebar" },
+    { "title": "Code: Show Search", "command": "vsc.view-search", "words": "find grep rg sidebar" },
+    { "title": "Code: Show Source Control", "command": "vsc.view-git", "words": "git diff commit changes" },
+    { "title": "Code: Show Spaces & Agents", "command": "vsc.view-agents", "words": "herdr spaces agents" },
+    { "title": "Code: Toggle Terminal Panel", "command": "layout.toggle", "args": { "id": "terminal-area" }, "words": "panel bottom terminal" },
+    { "title": "Code: Toggle Editor Pane", "command": "layout.toggle", "args": { "id": "editor" }, "words": "code maximize terminal" },
+    { "title": "Code: Toggle Word Wrap", "command": "vsc.toggle-wrap", "words": "editor wrap lines" }
+  ]
+}
